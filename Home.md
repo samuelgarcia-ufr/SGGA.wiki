@@ -55,6 +55,7 @@ Com esse total encontrado, o ator de negócio vai fazer uma comparação com o l
 Com essas informações em mão, o ator de negócio fará um balanço do mês para avaliar se os gastos foram corretos, se o limite foi atingido e outras análises possíveis.
 
 
-## Veja abaixo o Diagrama de Atividades do Sistema Gerenciador de Gastos com Alimentação
+## Veja abaixo os Diagramas de Atividades do Sistema Gerenciador de Gastos com Alimentação
 
-![Imagem do Diagrama de Negócios](https://github.com/samuelgarcia-ufr/SGGA/blob/main/Diagrama%20de%20atividade.png)
+![Imagem do Diagrama de Negócios 1](https://github.com/samuelgarcia-ufr/SGGA/blob/main/Diagrama%20de%20atividade.png)
+![Imagem do Diagrama de Negócios 2](https://github.com/samuelgarcia-ufr/SGGA/blob/main/Digrama%20de%20Atividades%202.png)
