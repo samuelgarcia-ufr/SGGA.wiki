@@ -59,3 +59,7 @@ Com essas informações em mão, o ator de negócio fará um balanço do mês pa
 
 ![Imagem do Diagrama de Negócios 1](https://github.com/samuelgarcia-ufr/SGGA/blob/main/Diagrama%20de%20atividade.png)
 ![Imagem do Diagrama de Negócios 2](https://github.com/samuelgarcia-ufr/SGGA/blob/main/Digrama%20de%20Atividades%202.png)
+
+## Veja abaixo o Diagrama de Classes do Sistema Gerenciador de Gastos com Alimentação
+
+![Imagem do Diagrama de Classes](https://github.com/samuelgarcia-ufr/SGGA/blob/main/diagrama_classes.drawio.png)
