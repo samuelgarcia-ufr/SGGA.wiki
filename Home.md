@@ -63,3 +63,14 @@ Com essas informações em mão, o ator de negócio fará um balanço do mês pa
 ## Veja abaixo o Diagrama de Classes do Sistema Gerenciador de Gastos com Alimentação
 
 ![Imagem do Diagrama de Classes](https://github.com/samuelgarcia-ufr/SGGA/blob/main/diagrama_classes.drawio.png)
+
+# Relacionamento das classes:
+
+A classe 'Usuario' é responsável por definir o limite de gastos através da classe 'MetaGasto' e registrar compras utilizando a classe 'Compra';
+
+A classe 'Alerta' é responsável por enviar um alerta para classe 'Usuario' quando o limite for atingido;
+
+A classe 'Compra' conterá itens derivados da classe 'Item' e ao final irá comparar o valor total com a classe 'MetaGasto';
+
+A classe 'Item' será categorizada através da classe 'Categoria'.
+
